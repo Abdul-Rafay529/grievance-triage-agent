@@ -1,0 +1,40 @@
+payment	My cash grant instalment has not arrived this month.
+payment	I received less money than the amount approved.
+payment	The second tranche for my house is three weeks late.
+payment	Payment shows as sent but my account is empty.
+payment	The agent charged me a fee to withdraw my grant.
+payment	My instalment went to the wrong account.
+payment	When will the third instalment be released?
+payment	I was paid once but the schedule says twice.
+registration	My name is missing from the beneficiary list.
+registration	My identity card number is entered wrongly in your records.
+registration	I applied two months ago and have heard nothing.
+registration	My family was surveyed but not registered.
+registration	The system shows my application twice.
+registration	I moved house and need my address updated.
+registration	The head of household name is spelled incorrectly.
+registration	How can I check whether my form was accepted?
+construction	The mason says the approved design does not fit my plot.
+construction	Our house inspection has not happened yet.
+construction	The inspector marked my plinth incomplete but it is finished.
+construction	Cement supplied was damaged by rain.
+construction	I need guidance on the flood resistant design.
+construction	Water is still standing where we have to build.
+construction	A wall cracked a week after construction.
+construction	The engineer did not come on the scheduled date.
+staff_conduct	A field worker asked me for money to approve my case.
+staff_conduct	The officer was rude and refused to listen.
+staff_conduct	Staff at the office keep sending me away without an answer.
+staff_conduct	Someone collected our documents and demanded a commission.
+staff_conduct	The surveyor favoured his own relatives.
+staff_conduct	Nobody at the centre treats women applicants with respect.
+staff_conduct	An official threatened to remove my name if I complain.
+staff_conduct	The helpline operator hung up on me twice.
+training	When is the next vocational training in our village?
+training	I enrolled in the web course but got no schedule.
+training	The training centre is too far for women to travel.
+training	I did not receive my course certificate.
+training	The trainer was absent for the whole week.
+training	Can I join the tailoring programme?
+training	The computers in the training lab do not work.
+training	Please hold evening classes for people who work.
